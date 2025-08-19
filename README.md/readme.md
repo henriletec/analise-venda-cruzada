@@ -53,3 +53,21 @@ Por fim, eu ordenei a tabela pela frequência, da maior para a menor, e selecion
 
 
 # Conclusão
+
+Com a análise feita, conseguimos transformar dados brutos em uma grande resposta de negócio, clara e valiosa. Demonstrando os pares de produtos que os clientes mais compram juntos.
+
+•	*Móveis e Decoração e Cama, Mesa e Banho é a principal combinação.*
+
+•	*Pares lógicos, como Bebês e Brinquedos, **validaram** nossa análise.*
+
+•	*Pares **inesperados**, como **Beleza e Saúde** com **Esporte e Lazer**, **abriram novas oportunidades de negócio**.*
+
+O que poderia propor é a criação de uma promoção específica com os pares, *" Compre um item de decoração e ganhe 10% de desconto em qualquer produto cama,mesa e banho"*
+
+Se um cliente dentro do site adiciona um produto de *bebê*, o sistema de recomendação poderia mostrar brinquedos que combinam com a faixa etária do produto.
+
+Outro tipo de conclusão é em relação ao estoque, com produtos pares mais lógicos, como o nosso caso, *Móveis e decoração com cama mesa e banho*. Os produtos com pares de maior venda devem ter um estoque maior.
+
+Podendo também criar dentro do site, alguns *Kits* de produtos já envolvendo os pares, ofertando um desconto ao comprar o kit completo.
+
+Espero que tenham gostado, compreendido e tenha acrescentado como aprendizado para todos nós.
